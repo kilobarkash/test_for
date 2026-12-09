@@ -2,40 +2,10 @@
   "version": 1,
   "tests": [
     {
-      "id": "7",
-      "name": "Фалсафа (рейтинги2 + экзамен)",
-      "teacher" : "Мирзоева З",
-      "url": "https://kilobarkash.github.io/test_for/tests/фалсафа.json"
-    },
-    {
-      "id": "8",
-      "name": "Асосҳои алгоритм ва забонҳои барномасози (рейтинги2)",
-      "teacher" : "Бобохонов Х",
-      "url": "https://kilobarkash.github.io/test_for/tests/бобохонов2.json"
-    },
-    {
-      "id": "9",
-      "name": "Забони Англиси (рейтинги2)",
-      "teacher" : "Чумаева ",
-      "url": "https://kilobarkash.github.io/test_for/tests/англиси1.json"
-    },
-    {
-      "id": "10",
-      "name": "Мелиев (рейтинги2)",
-      "teacher" : "Мелиев ",
-      "url": "https://kilobarkash.github.io/test_for/tests/мелиев2.json"
-    },
-    {
-      "id": "11",
-      "name": "Java (рейтинги2)",
-      "teacher" : "Кадамшоев",
-      "url": "https://kilobarkash.github.io/test_for/tests/java2.json"
-    },
-    {
-      "id": "12",
-      "name": "KTM",
+      "id": "13",
+      "name": "Тахлили Иктисоди",
       "teacher" : "",
-      "url": "https://kilobarkash.github.io/test_for/tests/KTM.json"
+      "url": "https://kilobarkash.github.io/test_for/tests/tahlili_iqtisodi.json"
     },
   ],
 }
